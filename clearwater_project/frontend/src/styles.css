@@ -1,0 +1,24 @@
+
+:root{
+  --bg:#f5f7fb;
+  --card:#fff;
+  --text:#111;
+}
+.dark{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --text:#e6eef8;
+}
+body,html,#root{height:100%}
+body{margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:var(--text)}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:transparent}
+main{padding:20px}
+.container{display:flex;gap:20px;flex-wrap:wrap}
+.card{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.08);min-width:260px}
+.filter-panel{width:260px}
+.summary{display:flex;gap:12px;flex-wrap:wrap}
+.summary .card{flex:1;min-width:180px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:8px;border-bottom:1px solid rgba(0,0,0,0.06)}
+.login{max-width:420px;margin:30px auto;padding:20px}
+.chart-area{width:100%;max-width:700px}
